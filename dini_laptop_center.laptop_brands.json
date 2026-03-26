@@ -1,0 +1,25 @@
+[{
+  "_id": {
+    "$oid": "69c4bd9ebd9b4e3113793a79"
+  },
+  "laptop_brand": "HP",
+  "series": "pavilion",
+  "price": 60000,
+  "Price": 62000
+},
+{
+  "_id": {
+    "$oid": "69c4bdb2bd9b4e3113793a7a"
+  },
+  "laptop_brand": "HP",
+  "series": "envy",
+  "price": 65000
+},
+{
+  "_id": {
+    "$oid": "69c4bdb2bd9b4e3113793a7b"
+  },
+  "laptop_brand": "HP",
+  "series": "victus",
+  "price": 78000
+}]

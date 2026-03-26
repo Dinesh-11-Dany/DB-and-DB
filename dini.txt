@@ -1,0 +1,15 @@
+use dini_laptop_center
+db.createCollection("laptop_brands")
+db.laptop_brands.insertOne({laptop_brand:"HP",series:"pavilion",price:60000})
+db.laptop_brands.insertMany([{laptop_brand:"HP",series:"envy",price:65000},{laptop_brand:"HP",series:"victus",price:78000}])
+db.laptop_brands.find({price:65000})
+db.laptop_brands.find()
+db.laptop_brands.updateOne({series: 'pavilion'},{$set:{Price:62000}})
+db.laptop_brands.deleteOne({series: 'envy'})
+db.laptop_brands.deleteMany({series: 'victus'},{series:'pavilion'})
+show collections
+db.laptop_brands.drop()
+show collections
+
+
+
